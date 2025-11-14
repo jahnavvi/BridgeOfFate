@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f0381d667ece094183f0d3cba1fb718, type: 3}
+  m_Name: AutoQuestionDatabase
+  m_EditorClassIdentifier: 
+  questions:
+  - {fileID: 11400000, guid: ce1ade4e1b87ebc499cf8dd5ec1a1141, type: 2}
+  - {fileID: 11400000, guid: cd9e2c7bd4672f04496aa21a2f10b674, type: 2}
+  - {fileID: 11400000, guid: e640d29969ae228458360df304c342d7, type: 2}
+  - {fileID: 11400000, guid: 3055377b0b771b244871351c8813e249, type: 2}
+  - {fileID: 11400000, guid: 041ce1028afadd04a8938855b5163396, type: 2}
+  - {fileID: 11400000, guid: 2042f89453555474eb102a9955f49171, type: 2}
+  - {fileID: 11400000, guid: 810b1e206944c5f47806d87a291d30e5, type: 2}
+  - {fileID: 11400000, guid: 4332f73d6ff78284c8f0cf51cfcc43fe, type: 2}
+  - {fileID: 11400000, guid: 9730169ee97f9714ab79cd4287f754ec, type: 2}
